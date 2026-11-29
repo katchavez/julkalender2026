@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dagens lucka – Julkalender</title>
+
+    <!-- FÖRLOADDA BAKGRUNDSBILDER -->
+    <link rel="preload" as="image" href="images/design/sidobakgrund.png">
+    <link rel="preload" as="image" href="images/design/bakgrund.png">
+
+    <!-- STILMALL -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="daily-body">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+
+            <!-- HEMKNAPP -->
+            <a
+                id="home-button"
+                class="home-button"
+                href="index.html"
+                aria-label="Till startsidan"
+                title="Till startsidan"
+            >
+                ⌂
+            </a>
+
+            <!-- SPRÅKKNAPPAR -->
+            <div class="language-selector">
+
+                <button id="language-sv" class="language-btn active">
+                    🇸🇪 Svenska
+                </button>
+
+                <button id="language-en" class="language-btn">
+                    🇬🇧 English
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+    <!-- DAGENS LUCKA -->
+    <main class="daily-page">
+
+        <!-- DATUM -->
+        <p class="daily-date" id="daily-date">
+            1 DECEMBER
+        </p>
+
+        <!-- TITEL -->
+        <h1 id="daily-title">
+            Guds löften
+        </h1>
+
+        <!-- ILLUSTRATION -->
+        <section class="daily-illustration">
+
+            <img
+                id="daily-image"
+                src="images/picluckor/lucka1.png"
+                alt="Ängeln Gabriel berättar för Maria att hon ska föda Jesus"
+            >
+
+        </section>
+
+        <!-- DAGENS BIBELLÄSNING -->
+        <section class="daily-reading">
+
+            <h2 id="reading-heading">
+                Dagens bibelläsning
+            </h2>
+
+            <p id="daily-reading">
+                Lukas 1
+            </p>
+
+            <div id="daily-reading-text" class="reading-text">
+                <!-- Här visas dagens bibelkapitel -->
+            </div>
+
+        </section>
+
+        <!-- DAGENS BIBELVERS -->
+        <section class="daily-verse">
+
+            <h2 id="verse-heading">
+                Dagens bibelvers
+            </h2>
+
+            <p id="daily-verse-reference">
+                Lukas 1:37
+            </p>
+
+            <blockquote id="daily-verse-text">
+                Dagens bibelvers visas här.
+            </blockquote>
+
+        </section>
+
+        <!-- NAVIGERING MELLAN LUCKOR -->
+        <nav
+            id="door-navigation"
+            class="door-navigation"
+            aria-label="Navigera mellan luckor"
+        >
+
+            <!-- FÖREGÅENDE LUCKA -->
+            <a
+                id="previous-door"
+                class="door-nav-button previous-door"
+                href="#"
+                aria-label="Föregående lucka"
+                hidden
+            >
+                <span aria-hidden="true">←</span>
+            </a>
+
+            <!-- TILLBAKA TILL KALENDERN -->
+            <a
+                id="calendar-link"
+                class="calendar-nav-link"
+                href="index.html"
+            >
+                Tillbaka till alla luckor
+            </a>
+
+            <!-- NÄSTA LUCKA -->
+            <a
+                id="next-door"
+                class="door-nav-button next-door"
+                href="#"
+                aria-label="Nästa lucka"
+                hidden
+            >
+                <span aria-hidden="true">→</span>
+            </a>
+
+        </nav>
+
+    </main>
+
+    <!-- FOOTER -->
+    <div class="footer-image">
+
+        <img
+            src="images/design/footer.png"
+            alt="De tre vise männen på väg mot Betlehem"
+        >
+
+        <footer class="footer">
+            <p id="footer-title">24 dagar närmare Jesus</p>
+            <p id="footer-copyright">© 2026 Julkalender</p>
+        </footer>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="bibleContent.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

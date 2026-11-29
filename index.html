@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="En digital julkalender med 24 dagar närmare Jesus. Följ Lukasevangeliet, ett kapitel varje dag.">
+
+    <title>Julkalender – 24 dagar närmare Jesus</title>
+
+    <!-- FÖRLOADDA BAKGRUNDSBILDER -->
+    <link rel="preload" as="image" href="images/design/sidobakgrund.png">
+    <link rel="preload" as="image" href="images/design/bakgrund.png">
+
+    <!-- STILMALLAR -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="countdown.css">
+</head>
+
+<body class="home-page">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <div class="language-selector">
+                <button id="language-sv" class="language-btn active">
+                    🇸🇪 Svenska
+                </button>
+
+                <button id="language-en" class="language-btn">
+                    🇬🇧 English
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HEADERBILD -->
+    <section class="header-image">
+        <img
+            id="header-banner"
+            src="images/design/headersv.png"
+            alt="Julkalender – Lukasevangeliet"
+        >
+
+        <!-- NEDRÄKNING TILL FÖRSTA LUCKAN -->
+        <section
+            id="countdown-banner"
+            class="countdown-banner"
+            aria-label="Nedräkning till julkalenderns öppning"
+        >
+            <div class="countdown-content">
+                <span id="countdown-intro" class="countdown-intro">
+                    Första luckan öppnas om:
+                </span>
+
+                <div class="countdown-timer">
+                    <div class="countdown-unit">
+                        <span id="countdown-days" class="countdown-number">00</span>
+                        <span id="countdown-days-label" class="countdown-label">Dagar</span>
+                    </div>
+
+                    <span class="countdown-separator">|</span>
+
+                    <div class="countdown-unit">
+                        <span id="countdown-hours" class="countdown-number">00</span>
+                        <span id="countdown-hours-label" class="countdown-label">Timmar</span>
+                    </div>
+
+                    <span class="countdown-separator">|</span>
+
+                    <div class="countdown-unit">
+                        <span id="countdown-minutes" class="countdown-number">00</span>
+                        <span id="countdown-minutes-label" class="countdown-label">Minuter</span>
+                    </div>
+
+                    <span class="countdown-separator">|</span>
+
+                    <div class="countdown-unit">
+                        <span id="countdown-seconds" class="countdown-number">00</span>
+                        <span id="countdown-seconds-label" class="countdown-label">Sekunder</span>
+                    </div>
+                </div>
+            </div>
+
+            <p id="countdown-date" class="countdown-date">
+                1 december 2026 kl. 00:00 svensk tid (CET)
+            </p>
+        </section>
+    </section>
+
+    <!-- HUVUDINNEHÅLL -->
+    <main>
+
+        <!-- INTRODUKTION -->
+        <section class="hero">
+            <h1 class="hero-title">
+                <span id="hero-title">- 24 dagar av Lukasevangeliet -</span>
+            </h1>
+
+            <p class="hero-description">
+                Följ med på en resa genom Lukas 1–24 och upptäck
+                berättelsen om Jesus – från löftet om hans ankomst
+                till den uppståndne Herren.
+            </p>
+        </section>
+
+        <!-- JULKALENDERNS LUCKOR -->
+        <section class="calendar">
+            <div id="calendar-grid" class="calendar-grid">
+                <!-- Luckorna skapas med JavaScript -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER MED BILD OCH TEXT -->
+    <section class="footer-image">
+        <img
+            src="images/design/footer.png"
+            alt="De tre vise männen på väg mot Betlehem"
+        >
+
+        <footer class="footer">
+            <p id="footer-title">24 dagar närmare Jesus</p>
+            <p id="footer-copyright">© 2026 Julkalender</p>
+        </footer>
+    </section>
+
+    <!-- JAVASCRIPT -->
+    <script src="bibleContent.js"></script>
+    <script src="script.js"></script>
+    <script src="countdown.js"></script>
+
+</body>
+</html>
