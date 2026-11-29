@@ -191,7 +191,7 @@ let currentLanguage =
 const translations = {
     sv: {
         heroTitle: "- 24 dagar av Lukasevangeliet -",
-        heroDescription: "Följ med på en resa genom Lukas 1–24 och upptäck berättelsen om Jesus – från löftet om hans ankomst till den uppståndne Herren.",
+        heroDescription: "Oavsett om du är ny i tron eller har följt Jesus i många år är du varmt välkommen att följa med på en 24-dagars resa genom Lukasevangeliet. Läs, reflektera och upptäck mer om vem Jesus är – ett kapitel i taget.",
         calendarTitle: "Öppna dagens lucka",
         calendarDescription: "24 dagar med bibelläsning och en stund närmare Jesus.",
         reading: "Dagens läsning",
@@ -211,7 +211,7 @@ const translations = {
 
     en: {
         heroTitle: "- 24 Days Through the Gospel of Luke -",
-        heroDescription: "Join us on a journey through Luke 1–24 and discover the story of Jesus – from the promise of His coming to the risen Lord.",
+        heroDescription: "Whether you're new to faith or have followed Jesus for years, you're warmly invited to join us on a 24-day journey through the Gospel of Luke. Read, reflect and discover more about who Jesus is – one chapter at a time.",
         calendarTitle: "Open Today's Door",
         calendarDescription: "24 days of Bible reading and a moment closer to Jesus.",
         reading: "Today's reading",
